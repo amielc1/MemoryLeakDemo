@@ -1,0 +1,14 @@
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\bin\Debug\net9.0\MemoryLeakDemo.exe
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\bin\Debug\net9.0\MemoryLeakDemo.deps.json
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\bin\Debug\net9.0\MemoryLeakDemo.runtimeconfig.json
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\bin\Debug\net9.0\MemoryLeakDemo.dll
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\bin\Debug\net9.0\MemoryLeakDemo.pdb
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\MemoryLeakDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\MemoryLeakDemo.AssemblyInfoInputs.cache
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\MemoryLeakDemo.AssemblyInfo.cs
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\MemoryLeakDemo.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\MemoryLeakDemo.dll
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\refint\MemoryLeakDemo.dll
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\MemoryLeakDemo.pdb
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\MemoryLeakDemo.genruntimeconfig.cache
+C:\Users\ADMIN\RiderProjects\MemoryLeakDemo\MemoryLeakDemo\obj\Debug\net9.0\ref\MemoryLeakDemo.dll
